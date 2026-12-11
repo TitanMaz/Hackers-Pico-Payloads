@@ -2,6 +2,7 @@
 # These payloads are to be used with a Bad Pico
 ##Make your Bad Pico Here: https://github.com/TitanMaz/Bad-Pico
 #Payloads to be used with your Raspberry Pi Pico
+This is to be used on your own hardware or with consent of another person this is otherwise illegal I am not liable for anything you do with these tools Use at your own risk
 
 MORE PAYLOADS ARE TO BE ADDED AT LATER DATES
 
