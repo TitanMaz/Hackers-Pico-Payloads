@@ -1,4 +1,4 @@
-# ⚡ Bad-Pico-Payloads
+# ⚡ Hackers-Pico-Payloads
 
 <p align="center">
   **Payloads for your Raspberry Pi Pico BadUSB**
@@ -8,9 +8,9 @@
 
 ## 🔌 What is this?
 
-These payloads are to be used with a Bad Pico.
+These payloads are to be used with a Hackers Pico.
 
-🔗 **Make your Bad Pico here:** https://github.com/TitanMaz/Bad-Pico
+🔗 **Make your Bad Pico here:** https://github.com/TitanMaz/Hackers-Pico
 
 Payloads to be used with your Raspberry Pi Pico.
 
